@@ -1,0 +1,209 @@
+!DOCTYPE html>
+<!-- LEARNED: <!DOCTYPE html> tells the browser this page uses HTML5. It always goes on line 1. -->
+<html lang="en">
+<!-- LEARNED: <html> wraps the whole page. lang="en" tells browsers and screen readers the page is in English. -->
+
+<head>
+  <!-- LEARNED: <head> holds info ABOUT the page. None of it is shown on the page itself. -->
+
+  <meta charset="UTF-8">
+  <!-- LEARNED: charset="UTF-8" makes letters, accents, and symbols display correctly. -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- LEARNED: the viewport meta tag makes the page fit phone screens.
+       This is needed for my PHONE VIEW sketch to work later. -->
+
+  <title>Films That Stayed With Me</title>
+  <!-- LEARNED: <title> is the text shown on the browser tab. -->
+
+  <link rel="stylesheet" href="style.css">
+  <!-- LEARNED: <link> connects an outside CSS file (style.css) to this page. -->
+</head>
+
+<body>
+  <!-- LEARNED: <body> holds everything that is visible on the page. -->
+
+  <!-- ===================== HEADER ===================== -->
+  <header>
+    <!-- LEARNED: <header> is a semantic tag for the top part of a page.
+         Semantic tags describe their purpose, which helps screen readers and search engines. -->
+
+    <h1>"Films That Stayed With Me"</h1>
+    <!-- LEARNED: <h1> is the main heading. Use only one per page. h2 to h6 get smaller. -->
+
+    <p>Five film recommendations about family and connection</p>
+    <!-- LEARNED: <p> is a paragraph of text. -->
+  </header>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav>
+    <!-- LEARNED: <nav> wraps the main navigation links.
+         Sketch notes: stays at the top when scrolling (CSS position: sticky, later).
+         On phone it becomes a "Menu" button with a hamburger icon (CSS/JS, later). -->
+
+    <button type="button" id="menu-button" aria-label="Open menu">
+      &#9776; Menu
+    </button>
+    <!-- LEARNED: <button> is a clickable button. &#9776; is the hamburger icon (HTML entity).
+         aria-label describes the button for screen readers.
+         This button should only show on phone view. -->
+
+    <ul>
+      <!-- LEARNED: <ul> is an unordered list (bullets). Each item inside is an <li>. -->
+      <li><a href="#home">Home</a></li>
+      <li><a href="#films">Films</a></li>
+      <li><a href="#about">About</a></li>
+      <!-- LEARNED: <a href="#id"> makes a link. Using # jumps to the element with that id on the same page. -->
+    </ul>
+  </nav>
+
+  <!-- ===================== MAIN CONTENT ===================== -->
+  <main>
+    <!-- LEARNED: <main> holds the main content of the page. Use only one per page. -->
+
+    <!-- ---------- Introduction ---------- -->
+    <section id="home">
+      <!-- LEARNED: <section> groups related content. id gives it a unique name so links can jump to it. -->
+      <h2>Introduction</h2>
+      <!-- LEARNED: <h2> is a sub-heading under the h1. -->
+      <p>Write a short introduction about why you picked these films here.</p>
+    </section>
+
+    <!-- ---------- Films ---------- -->
+    <section id="films">
+      <h2>Films</h2>
+
+      <!-- Film 1 -->
+      <article class="film active">
+        <!-- LEARNED: the "active" class marks which film is showing. JavaScript moves it to the next film. -->
+        <!-- LEARNED: <article> is a self-contained piece of content, like one film entry.
+             class="film" lets me style every film the same way in CSS (same size images, 40px gap). -->
+
+        <img src="images/aftersun.jpg" alt="Poster or still from Aftersun" width="400">
+        <!-- LEARNED: <img> shows an image. It has no closing tag.
+             src = where the image file is. alt = text shown if the image fails to load, and read by screen readers.
+             Remember to create an "images" folder and add the picture. -->
+
+        <div class="film-info">
+          <!-- LEARNED: <div> is a generic container used to group things for layout. -->
+          <h3>1. Aftersun</h3>
+          <!-- LEARNED: <h3> is a heading under h2. -->
+          <p>Write why this film stayed with you here.</p>
+          <p>Add more thoughts about it here.</p>
+        </div>
+
+        <aside class="available-on">
+          <!-- LEARNED: <aside> is for content related to, but separate from, the main content. -->
+          <h4>Available on:</h4>
+          <ul>
+            <li>
+              <a href="https://tubitv.com" target="_blank" rel="noopener noreferrer">
+                <img src="images/logos/tubi.png" alt="Tubi TV">
+              </a>
+              <!-- LEARNED: putting an <img> inside an <a> makes the image a clickable link.
+                   target="_blank" opens the link in a new tab.
+                   rel="noopener noreferrer" is a safety measure for links that open in a new tab.
+                   TODO: replace the homepage link with the link to Aftersun on Tubi. -->
+            </li>
+            <li>
+              <a href="https://www.amazon.com/Amazon-Video/b?node=2858778011" target="_blank" rel="noopener noreferrer">
+                <img src="images/logos/amazon-video.png" alt="Amazon Video">
+              </a>
+            </li>
+          </ul>
+        </aside>
+      </article>
+
+      <!-- Film 2 -->
+      <article class="film">
+        <img src="images/paris-texas.jpg" alt="Poster or still from Paris, Texas" width="400">
+
+        <div class="film-info">
+          <h3>2. Paris, Texas</h3>
+          <p>Write why this film stayed with you here.</p>
+          <p>Add more thoughts about it here.</p>
+        </div>
+
+        <aside class="available-on">
+          <h4>Available on:</h4>
+          <ul>
+            <li>
+              <a href="https://www.primevideo.com" target="_blank" rel="noopener noreferrer">
+                <img src="images/logos/prime-video.png" alt="Prime Video">
+              </a>
+            </li>
+            <li>
+              <a href="https://www.hbomax.com" target="_blank" rel="noopener noreferrer">
+                <img src="images/logos/hbo-max.png" alt="HBO Max">
+              </a>
+            </li>
+          </ul>
+        </aside>
+      </article>
+
+      <!-- TODO: Copy the <article> above to add Films 3, 4, and 5. -->
+
+      <!-- Previous / Next arrows -->
+      <div class="film-arrows">
+        <button type="button" id="prev-film" aria-label="Previous film">&#8592;</button>
+        <button type="button" id="next-film" aria-label="Next film">&#8594;</button>
+        <!-- LEARNED: &#8592; and &#8594; are left and right arrow entities.
+             The id lets JavaScript find each button. The script at the bottom switches the film. -->
+      </div>
+    </section>
+
+    <!-- ---------- About ---------- -->
+    <section id="about">
+      <h2>About</h2>
+      <p>Write a short note about yourself or this project.</p>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <!-- LEARNED: <footer> is for the bottom of the page: credits, copyright, etc.
+         Sketch note: same colors as the header. -->
+
+    <h2>Image list + credits</h2>
+    <ol>
+      <!-- LEARNED: <ol> is an ordered (numbered) list. -->
+      <li>Aftersun image: add source or credit here</li>
+      <li>Paris, Texas image: add source or credit here</li>
+    </ol>
+
+    <small>Made by: Nimshi</small>
+    <!-- LEARNED: <small> is for small print like credits. -->
+  </footer>
+
+  <script>
+    /* LEARNED: <script> holds JavaScript, which makes a page interactive.
+       This makes the phone Menu button show/hide the nav links. */
+    document.getElementById("menu-button").addEventListener("click", function () {
+      document.querySelector("nav ul").classList.toggle("open");
+    });
+
+    /* LEARNED: querySelectorAll finds ALL elements with a class and gives me a list. */
+    var films = document.querySelectorAll(".film");
+    var current = 0; /* LEARNED: a variable stores a value. 0 = the first film (counting starts at 0). */
+
+    /* LEARNED: a function is a reusable set of instructions. This one shows film number "index". */
+    function showFilm(index) {
+      films[current].classList.remove("active"); /* hide the current film */
+      current = index;
+      films[current].classList.add("active");    /* show the new film */
+    }
+
+    document.getElementById("next-film").addEventListener("click", function () {
+      /* % wraps around: after the last film it goes back to the first */
+      showFilm((current + 1) % films.length);
+    });
+
+    document.getElementById("prev-film").addEventListener("click", function () {
+      /* + films.length stops the number from going below 0 */
+      showFilm((current - 1 + films.length) % films.length);
+    });
+  </script>
+
+</body>
+</html>
+<!-- LEARNED: Every opening tag needs a closing tag (except empty ones like <img> and <meta>). -->
