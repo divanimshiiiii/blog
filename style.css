@@ -346,3 +346,20 @@ footer a:hover {
   article > img {
     aspect-ratio: 350 / 150;
   }
+   .available-on ul {
+    flex-direction: row;
+  }
+
+  .available-on li {
+    flex: 1;
+  }
+
+  footer {
+    margin: 0;
+    border-radius: 24px 24px 0 0;
+    padding: 24px;
+  }
+
+  .footer-name {
+    font-size: 40px;
+  }
