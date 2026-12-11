@@ -120,3 +120,8 @@ h2 {
   gap: 24px;
   margin: 48px 0;
 }
+.poster-row li {
+  flex: 0 1 190px;
+  border-radius: 4px;
+  box-shadow: 0 10px 40px var(--glow);
+}
