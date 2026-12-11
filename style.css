@@ -128,3 +128,4 @@ h2 {
 .poster-row li:nth-child(1) { --glow: rgba(232, 128, 58, 0.7); }
 .poster-row li:nth-child(2) { --glow: rgba(214, 69, 122, 0.7); }
 .poster-row li:nth-child(3) { --glow: rgba(58, 124, 196, 0.7); }
+.poster-row li:nth-child(4) { --glow: rgba(216, 67, 46, 0.7); }
