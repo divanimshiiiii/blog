@@ -153,3 +153,8 @@ article > img {
   object-fit: cover;
   border-radius: 20px;
 }
+.film-info h3 {
+  font-family: var(--font-title);
+  font-size: 22px;
+  margin-bottom: 8px;
+}
