@@ -55,3 +55,9 @@ header {
   text-align: center;
   padding: 36px 24px;
 }
+h1 {
+  font-family: var(--font-title);
+  font-size: 32px;
+  text-transform: uppercase;
+  line-height: 1.2;
+}
