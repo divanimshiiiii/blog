@@ -188,6 +188,13 @@ article > img {
   flex-direction: column;
   gap: 8px;
 }
+.available-on a {
+  display: block;
+  padding: 4px 12px;
+  border: 1px solid var(--brown);
+  border-radius: 100px;
+  background: var(--card);
+}
 #home h2 {
   align-self: center;
   width: auto;
