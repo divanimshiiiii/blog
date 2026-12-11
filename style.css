@@ -279,6 +279,13 @@ footer a:hover {
   background: var(--cream);
   color: var(--brown);
 }
+.credits {
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(245, 238, 220, 0.3);
+  font-family: var(--font-label);
+  font-size: 12px;
+}
 #home h2::after {
   content: "";
   display: block;
