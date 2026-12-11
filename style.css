@@ -313,3 +313,15 @@ footer a:hover {
   header p {
     font-size: 12px;
   }
+  nav {
+    gap: 24px;
+    padding: 12px 24px;
+  }
+
+  #home {
+    padding: 24px;
+  }
+
+  #home p:not(.label) {
+    font-size: 13px;
+  }
