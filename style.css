@@ -70,4 +70,7 @@ header p {
   justify-content: center;
   gap: 32px;
   width: fit-content;
+  margin: 24px auto;
+  padding: 12px 32px;
+  border: 1px solid var(--brown);
   }
