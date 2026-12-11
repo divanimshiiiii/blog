@@ -36,3 +36,16 @@ img {
   display: block;
   max-width: 100%;
 }
+ul {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+}
+
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
