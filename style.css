@@ -337,3 +337,12 @@ footer a:hover {
   .poster-row li {
     flex: 1 1 0;
   }
+   article {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 32px 0;
+  }
+
+  article > img {
+    aspect-ratio: 350 / 150;
+  }
