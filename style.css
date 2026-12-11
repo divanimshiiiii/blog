@@ -300,3 +300,16 @@ footer a:hover {
   margin: 12px auto 0;
   background: #c8553d;
 }
+
+@media (max-width: 600px) {
+  main {
+    padding: 0 20px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  header p {
+    font-size: 12px;
+  }
