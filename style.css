@@ -175,6 +175,14 @@ article > img {
   border: 1px solid var(--brown);
   border-radius: 12px;
 }
+.available-on h4 {
+  font-family: var(--font-label);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
 #home h2 {
   align-self: center;
   width: auto;
