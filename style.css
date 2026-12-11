@@ -279,6 +279,17 @@ footer a:hover {
   font-family: var(--font-label);
   font-size: 12px;
 }
+.credits h2 {
+  font-family: var(--font-label);
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.credits ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 24px;
+}
 #home h2 {
   align-self: center;
   width: auto;
