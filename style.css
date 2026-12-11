@@ -232,6 +232,13 @@ footer {
   padding-top: 24px;
   border-top: 1px solid rgba(245, 238, 220, 0.3);
 }
+footer blockquote {
+  max-width: 640px;
+  margin: 24px 0 48px;
+  font-family: var(--font-title);
+  font-style: italic;
+  font-size: 16px;
+}
 #home h2::after {
   content: "";
   display: block;
