@@ -183,6 +183,11 @@ article > img {
   color: var(--accent);
   margin-bottom: 8px;
 }
+.available-on ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
 #home h2 {
   align-self: center;
   width: auto;
