@@ -325,3 +325,15 @@ footer a:hover {
   #home p:not(.label) {
     font-size: 13px;
   }
+   h2 {
+    font-size: 22px;
+  }
+
+  .poster-row ul {
+    gap: 8px;
+    margin: 32px 0;
+  }
+
+  .poster-row li {
+    flex: 1 1 0;
+  }
