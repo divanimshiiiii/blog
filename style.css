@@ -239,6 +239,14 @@ footer blockquote {
   font-style: italic;
   font-size: 16px;
 }
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  font-family: var(--font-label);
+  font-size: 14px;
+}
 #home h2::after {
   content: "";
   display: block;
