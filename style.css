@@ -114,3 +114,9 @@ h2 {
   margin: 12px auto 0;
   background: var(--accent);
 }
+.poster-row ul {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin: 48px 0;
+}
