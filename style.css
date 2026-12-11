@@ -108,11 +108,6 @@ nav a:hover {
 h2 {
   font-family: var(--font-title);
   font-size: 28px;
-  display: block;
-  width: 60px;
-  height: 2px;
-  margin: 12px auto 0;
-  background: var(--accent);
 }
 .poster-row ul {
   display: flex;
