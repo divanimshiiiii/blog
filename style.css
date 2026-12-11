@@ -213,7 +213,9 @@ article > img {
   margin: 24px auto 64px;
   text-align: center;
 }
-
+#about h2 {
+  margin-bottom: 12px;
+}
 #home h2::after {
   content: "";
   display: block;
