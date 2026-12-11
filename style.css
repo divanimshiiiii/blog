@@ -254,6 +254,10 @@ footer cite {
   font-family: var(--font-label);
   font-size: 14px;
 }
+.footer-links {
+  display: flex;
+  gap: 32px;
+}
 #home h2::after {
   content: "";
   display: block;
