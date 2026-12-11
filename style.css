@@ -49,3 +49,9 @@ main {
   margin: 0 auto;
   padding: 0 24px;
 }
+header {
+  background: var(--brown);
+  color: var(--cream);
+  text-align: center;
+  padding: 36px 24px;
+}
