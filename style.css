@@ -158,3 +158,7 @@ article > img {
   font-size: 22px;
   margin-bottom: 8px;
 }
+.film-info p {
+  font-size: 14px;
+  line-height: 1.7;
+}
