@@ -125,3 +125,4 @@ h2 {
   border-radius: 4px;
   box-shadow: 0 10px 40px var(--glow);
 }
+.poster-row li:nth-child(1) { --glow: rgba(232, 128, 58, 0.7); }
