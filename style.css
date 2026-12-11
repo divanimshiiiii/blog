@@ -195,6 +195,11 @@ article > img {
   border-radius: 100px;
   background: var(--card);
 }
+.available-on img {
+  height: 20px;
+  width: auto;
+  margin: 0 auto;
+}
 #home h2 {
   align-self: center;
   width: auto;
