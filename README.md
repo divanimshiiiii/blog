@@ -19,5 +19,5 @@ How to View :
 git clone https://github.com/divanimshiiiiii/blog.git
 2. Open index.html in your browser.
 
-Author
+Author :
 Nimshi D. Burnea
