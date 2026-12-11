@@ -258,6 +258,18 @@ footer cite {
   display: flex;
   gap: 32px;
 }
+footer a {
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.socials {
+  display: flex;
+  gap: 12px;
+}
 #home h2::after {
   content: "";
   display: block;
