@@ -147,3 +147,9 @@ article {
   align-items: start;
   padding: 48px 0;
 }
+article > img {
+  width: 100%;
+  aspect-ratio: 6 / 5;
+  object-fit: cover;
+  border-radius: 20px;
+}
