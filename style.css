@@ -68,4 +68,6 @@ header p {
     nav {
   display: flex;
   justify-content: center;
+  gap: 32px;
+  width: fit-content;
   }
