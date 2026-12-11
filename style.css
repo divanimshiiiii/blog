@@ -1,0 +1,12 @@
+:root {
+  --brown: #2b1a10;
+  --cream: #f5eedc;
+  --card: #fbf7ec;
+  --border: #e4dcc6;
+  --accent: #c8553d;
+
+  --font-title: "Playfair Display", serif;
+  --font-body: "Lora", serif;
+  --font-label: "Inter", sans-serif;
+  --font-logo: "Caprasimo", serif;
+}
