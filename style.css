@@ -130,3 +130,9 @@ h2 {
 .poster-row li:nth-child(3) { --glow: rgba(58, 124, 196, 0.7); }
 .poster-row li:nth-child(4) { --glow: rgba(216, 67, 46, 0.7); }
 .poster-row li:nth-child(5) { --glow: rgba(79, 143, 74, 0.7); }
+
+.poster-row img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
