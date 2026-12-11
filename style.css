@@ -77,3 +77,10 @@ header p {
   font-size: 14px;
   text-transform: uppercase;
   }
+  nav a {
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
