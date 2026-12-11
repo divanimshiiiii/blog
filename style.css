@@ -162,3 +162,32 @@ article > img {
   font-size: 14px;
   line-height: 1.7;
 }
+
+#home h2 {
+  position: static;
+  height: auto;
+  overflow: visible;
+  line-height: 1.3;
+}
+.available-on {
+  padding: 14px;
+  background: var(--card);
+  border: 1px solid var(--brown);
+  border-radius: 12px;
+}
+#home h2 {
+  align-self: center;
+  width: auto;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+#home h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 2px;
+  margin: 12px auto 0;
+  background: #c8553d;
+}
