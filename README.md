@@ -16,7 +16,7 @@ Built With
 
 How to View :
 1. Clone or download this repository:
-git clone https://github.com/divanimshiiiiii/blog.git
+https://divanimshiiiii.github.io/blog/
 2. Open index.html in your browser.
 
 Author :
